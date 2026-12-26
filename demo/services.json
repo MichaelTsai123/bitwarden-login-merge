@@ -1,0 +1,19 @@
+{
+  "services": [
+    {
+      "name": "Example Service",
+      "hosts": [
+        "login.example.com",
+        "account.example.com",
+        "com.example.login"
+      ]
+    },
+    {
+      "name": "Other Example Service",
+      "hosts": [
+        "login.example.net",
+        "account.example.net"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "services": [
+    {
+      "name": "Google",
+      "hosts": [
+        "google.com",
+        "accounts.google.com",
+        "mail.google.com",
+        "gmail.com",
+        "youtube.com",
+        "www.youtube.com",
+        "com.google.android.gm",
+        "com.google.android.youtube"
+      ]
+    },
+    {
+      "name": "Microsoft",
+      "hosts": [
+        "microsoft.com",
+        "account.microsoft.com",
+        "login.microsoftonline.com",
+        "live.com",
+        "login.live.com",
+        "outlook.com",
+        "outlook.live.com",
+        "office.com",
+        "www.office.com",
+        "microsoft365.com",
+        "www.microsoft365.com",
+        "com.microsoft.office.outlook"
+      ]
+    },
+    {
+      "name": "Apple",
+      "hosts": [
+        "apple.com",
+        "www.apple.com",
+        "account.apple.com",
+        "appleid.apple.com",
+        "icloud.com",
+        "www.icloud.com"
+      ]
+    },
+    {
+      "name": "Amazon",
+      "hosts": [
+        "amazon.com",
+        "www.amazon.com",
+        "amazon.co.uk",
+        "www.amazon.co.uk",
+        "amazon.de",
+        "www.amazon.de",
+        "amazon.co.jp",
+        "www.amazon.co.jp",
+        "com.amazon.mshop.android.shopping"
+      ]
+    },
+    {
+      "name": "Steam",
+      "hosts": [
+        "steampowered.com",
+        "store.steampowered.com",
+        "steamcommunity.com",
+        "help.steampowered.com",
+        "com.valvesoftware.android.steam.community"
+      ]
+    },
+    {
+      "name": "Facebook",
+      "hosts": [
+        "facebook.com",
+        "www.facebook.com",
+        "m.facebook.com",
+        "messenger.com",
+        "www.messenger.com",
+        "com.facebook.katana",
+        "com.facebook.orca"
+      ]
+    },
+    {
+      "name": "GitHub",
+      "hosts": [
+        "github.com",
+        "www.github.com",
+        "gist.github.com",
+        "com.github.android"
+      ]
+    },
+    {
+      "name": "GitLab",
+      "hosts": [
+        "gitlab.com",
+        "www.gitlab.com"
+      ]
+    },
+    {
+      "name": "Netflix",
+      "hosts": [
+        "netflix.com",
+        "www.netflix.com",
+        "com.netflix.mediaclient"
+      ]
+    },
+    {
+      "name": "Spotify",
+      "hosts": [
+        "spotify.com",
+        "accounts.spotify.com",
+        "open.spotify.com",
+        "www.spotify.com",
+        "com.spotify.music"
+      ]
+    },
+    {
+      "name": "Discord",
+      "hosts": [
+        "discord.com",
+        "www.discord.com",
+        "discordapp.com",
+        "com.discord"
+      ]
+    },
+    {
+      "name": "Twitch",
+      "hosts": [
+        "twitch.tv",
+        "www.twitch.tv",
+        "m.twitch.tv",
+        "passport.twitch.tv",
+        "tv.twitch.android.app"
+      ]
+    },
+    {
+      "name": "Reddit",
+      "hosts": [
+        "reddit.com",
+        "www.reddit.com",
+        "old.reddit.com",
+        "com.reddit.frontpage"
+      ]
+    },
+    {
+      "name": "X",
+      "hosts": [
+        "x.com",
+        "www.x.com",
+        "twitter.com",
+        "www.twitter.com",
+        "mobile.twitter.com",
+        "com.twitter.android"
+      ]
+    },
+    {
+      "name": "PayPal",
+      "hosts": [
+        "paypal.com",
+        "www.paypal.com",
+        "com.paypal.android.p2pmobile"
+      ]
+    },
+    {
+      "name": "Adobe",
+      "hosts": [
+        "adobe.com",
+        "www.adobe.com",
+        "account.adobe.com",
+        "auth.services.adobe.com"
+      ]
+    },
+    {
+      "name": "Dropbox",
+      "hosts": [
+        "dropbox.com",
+        "www.dropbox.com",
+        "com.dropbox.android"
+      ]
+    },
+    {
+      "name": "Notion",
+      "hosts": [
+        "notion.so",
+        "www.notion.so",
+        "notion.com",
+        "www.notion.com",
+        "notion.id"
+      ]
+    },
+    {
+      "name": "OpenAI",
+      "hosts": [
+        "openai.com",
+        "www.openai.com",
+        "platform.openai.com",
+        "auth.openai.com",
+        "chatgpt.com",
+        "chat.openai.com",
+        "com.openai.chatgpt"
+      ]
+    }
+  ]
+}

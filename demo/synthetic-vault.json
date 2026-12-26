@@ -1,0 +1,616 @@
+{
+  "items": [
+    {
+      "object": "item",
+      "id": "00000000-0000-4000-8000-000000000001",
+      "type": 1,
+      "name": "Synthetic login",
+      "organizationId": null,
+      "collectionIds": [],
+      "folderId": null,
+      "favorite": false,
+      "reprompt": 0,
+      "notes": null,
+      "fields": [],
+      "passwordHistory": [],
+      "attachments": [],
+      "creationDate": "2025-01-01T00:00:00.000Z",
+      "revisionDate": "2025-01-01T00:00:00.000Z",
+      "deletedDate": null,
+      "login": {
+        "username": "user@example.com",
+        "password": "FakePassword123!",
+        "totp": null,
+        "fido2Credentials": [],
+        "uris": [
+          {
+            "uri": "https://login.example.com/sign-in",
+            "match": null
+          },
+          {
+            "uri": "https://account.example.com/profile",
+            "match": 1
+          }
+        ]
+      }
+    },
+    {
+      "object": "item",
+      "id": "00000000-0000-4000-8000-000000000002",
+      "type": 1,
+      "name": "Synthetic login",
+      "organizationId": null,
+      "collectionIds": [],
+      "folderId": null,
+      "favorite": false,
+      "reprompt": 0,
+      "notes": null,
+      "fields": [],
+      "passwordHistory": [],
+      "attachments": [],
+      "creationDate": "2025-01-01T00:00:00.000Z",
+      "revisionDate": "2025-01-01T00:00:00.000Z",
+      "deletedDate": null,
+      "login": {
+        "username": "user@example.com",
+        "password": "FakePassword123!",
+        "totp": null,
+        "fido2Credentials": [],
+        "uris": [
+          {
+            "uri": "androidapp://com.example.login",
+            "match": 5
+          },
+          {
+            "uri": "https://login.example.com/sign-in",
+            "match": 3
+          },
+          {
+            "uri": "https://login.example.com/sign-in",
+            "match": null
+          }
+        ]
+      }
+    },
+    {
+      "object": "item",
+      "id": "00000000-0000-4000-8000-000000000003",
+      "type": 1,
+      "name": "Synthetic login",
+      "organizationId": null,
+      "collectionIds": [],
+      "folderId": null,
+      "favorite": false,
+      "reprompt": 0,
+      "notes": null,
+      "fields": [],
+      "passwordHistory": [],
+      "attachments": [],
+      "creationDate": "2025-01-01T00:00:00.000Z",
+      "revisionDate": "2025-01-01T00:00:00.000Z",
+      "deletedDate": null,
+      "login": {
+        "username": "user@example.com",
+        "password": "OtherFakePassword123!",
+        "totp": null,
+        "fido2Credentials": [],
+        "uris": [
+          {
+            "uri": "https://account.example.com/profile",
+            "match": 1
+          }
+        ]
+      }
+    },
+    {
+      "object": "item",
+      "id": "00000000-0000-4000-8000-000000000004",
+      "type": 1,
+      "name": "Synthetic login",
+      "organizationId": null,
+      "collectionIds": [],
+      "folderId": null,
+      "favorite": false,
+      "reprompt": 0,
+      "notes": null,
+      "fields": [],
+      "passwordHistory": [],
+      "attachments": [],
+      "creationDate": "2025-01-01T00:00:00.000Z",
+      "revisionDate": "2025-01-01T00:00:00.000Z",
+      "deletedDate": null,
+      "login": {
+        "username": "other@example.com",
+        "password": "FakePassword123!",
+        "totp": null,
+        "fido2Credentials": [],
+        "uris": [
+          {
+            "uri": "https://account.example.com/profile",
+            "match": 1
+          }
+        ]
+      }
+    },
+    {
+      "object": "item",
+      "id": "00000000-0000-4000-8000-000000000005",
+      "type": 1,
+      "name": "Synthetic login",
+      "organizationId": null,
+      "collectionIds": [],
+      "folderId": null,
+      "favorite": false,
+      "reprompt": 0,
+      "notes": null,
+      "fields": [],
+      "passwordHistory": [],
+      "attachments": [],
+      "creationDate": "2025-01-01T00:00:00.000Z",
+      "revisionDate": "2025-01-01T00:00:00.000Z",
+      "deletedDate": null,
+      "login": {
+        "username": "user@example.com",
+        "password": "FakePassword123!",
+        "totp": null,
+        "fido2Credentials": [],
+        "uris": [
+          {
+            "uri": "https://login.example.net",
+            "match": null
+          }
+        ]
+      }
+    },
+    {
+      "object": "item",
+      "id": "00000000-0000-4000-8000-000000000006",
+      "type": 1,
+      "name": "Synthetic login",
+      "organizationId": null,
+      "collectionIds": [],
+      "folderId": null,
+      "favorite": false,
+      "reprompt": 0,
+      "notes": null,
+      "fields": [],
+      "passwordHistory": [],
+      "attachments": [],
+      "creationDate": "2025-01-01T00:00:00.000Z",
+      "revisionDate": "2025-01-01T00:00:00.000Z",
+      "deletedDate": null,
+      "login": {
+        "username": "user@example.com",
+        "password": "FakePassword123!",
+        "totp": null,
+        "fido2Credentials": [],
+        "uris": [
+          {
+            "uri": "https://unlisted.example.org",
+            "match": null
+          }
+        ]
+      }
+    },
+    {
+      "object": "item",
+      "id": "00000000-0000-4000-8000-000000000007",
+      "type": 1,
+      "name": "Synthetic login",
+      "organizationId": null,
+      "collectionIds": [],
+      "folderId": null,
+      "favorite": false,
+      "reprompt": 0,
+      "notes": null,
+      "fields": [],
+      "passwordHistory": [],
+      "attachments": [],
+      "creationDate": "2025-01-01T00:00:00.000Z",
+      "revisionDate": "2025-01-01T00:00:00.000Z",
+      "deletedDate": null,
+      "login": {
+        "username": "user@example.com",
+        "password": "FakePassword123!",
+        "totp": null,
+        "fido2Credentials": [],
+        "uris": [
+          {
+            "uri": "https://login.example.com/sign-in",
+            "match": null
+          },
+          {
+            "uri": "https://login.example.net",
+            "match": null
+          }
+        ]
+      }
+    },
+    {
+      "object": "item",
+      "id": "00000000-0000-4000-8000-000000000008",
+      "type": 1,
+      "name": "Synthetic login",
+      "organizationId": null,
+      "collectionIds": [],
+      "folderId": null,
+      "favorite": false,
+      "reprompt": 0,
+      "notes": null,
+      "fields": [],
+      "passwordHistory": [],
+      "attachments": [],
+      "creationDate": "2025-01-01T00:00:00.000Z",
+      "revisionDate": "2025-01-01T00:00:00.000Z",
+      "deletedDate": null,
+      "login": {
+        "username": "user@example.com",
+        "password": "FakePassword123!",
+        "totp": "FAKE-DEMO-TOTP",
+        "fido2Credentials": [],
+        "uris": [
+          {
+            "uri": "https://account.example.com/profile",
+            "match": 1
+          }
+        ]
+      }
+    },
+    {
+      "object": "item",
+      "id": "00000000-0000-4000-8000-000000000009",
+      "type": 1,
+      "name": "Synthetic login",
+      "organizationId": null,
+      "collectionIds": [],
+      "folderId": null,
+      "favorite": false,
+      "reprompt": 0,
+      "notes": null,
+      "fields": [],
+      "passwordHistory": [],
+      "attachments": [
+        {
+          "id": "synthetic",
+          "fileName": "synthetic.txt"
+        }
+      ],
+      "creationDate": "2025-01-01T00:00:00.000Z",
+      "revisionDate": "2025-01-01T00:00:00.000Z",
+      "deletedDate": null,
+      "login": {
+        "username": "user@example.com",
+        "password": "FakePassword123!",
+        "totp": null,
+        "fido2Credentials": [],
+        "uris": [
+          {
+            "uri": "https://account.example.com/profile",
+            "match": 1
+          }
+        ]
+      }
+    },
+    {
+      "object": "item",
+      "id": "00000000-0000-4000-8000-000000000010",
+      "type": 1,
+      "name": "Synthetic login",
+      "organizationId": null,
+      "collectionIds": [],
+      "folderId": null,
+      "favorite": false,
+      "reprompt": 0,
+      "notes": null,
+      "fields": [
+        {
+          "name": "Synthetic field",
+          "value": "fake",
+          "type": 0
+        }
+      ],
+      "passwordHistory": [],
+      "attachments": [],
+      "creationDate": "2025-01-01T00:00:00.000Z",
+      "revisionDate": "2025-01-01T00:00:00.000Z",
+      "deletedDate": null,
+      "login": {
+        "username": "user@example.com",
+        "password": "FakePassword123!",
+        "totp": null,
+        "fido2Credentials": [],
+        "uris": [
+          {
+            "uri": "https://account.example.com/profile",
+            "match": 1
+          }
+        ]
+      }
+    },
+    {
+      "object": "item",
+      "id": "00000000-0000-4000-8000-000000000011",
+      "type": 1,
+      "name": "Synthetic login",
+      "organizationId": null,
+      "collectionIds": [],
+      "folderId": null,
+      "favorite": false,
+      "reprompt": 0,
+      "notes": null,
+      "fields": [],
+      "passwordHistory": [],
+      "attachments": [],
+      "creationDate": "2025-01-01T00:00:00.000Z",
+      "revisionDate": "2025-01-01T00:00:00.000Z",
+      "deletedDate": null,
+      "login": {
+        "username": "user@example.com",
+        "password": "FakePassword123!",
+        "totp": null,
+        "fido2Credentials": [
+          {
+            "credentialId": "synthetic"
+          }
+        ],
+        "uris": [
+          {
+            "uri": "https://account.example.com/profile",
+            "match": 1
+          }
+        ]
+      }
+    },
+    {
+      "object": "item",
+      "id": "00000000-0000-4000-8000-000000000012",
+      "type": 1,
+      "name": "Synthetic login",
+      "organizationId": null,
+      "collectionIds": [],
+      "folderId": null,
+      "favorite": false,
+      "reprompt": 0,
+      "notes": null,
+      "fields": [],
+      "passwordHistory": [
+        {
+          "password": "OldFakePassword123!",
+          "lastUsedDate": "2025-01-01T00:00:00Z"
+        }
+      ],
+      "attachments": [],
+      "creationDate": "2025-01-01T00:00:00.000Z",
+      "revisionDate": "2025-01-01T00:00:00.000Z",
+      "deletedDate": null,
+      "login": {
+        "username": "user@example.com",
+        "password": "FakePassword123!",
+        "totp": null,
+        "fido2Credentials": [],
+        "uris": [
+          {
+            "uri": "https://account.example.com/profile",
+            "match": 1
+          }
+        ]
+      }
+    },
+    {
+      "object": "item",
+      "id": "00000000-0000-4000-8000-000000000013",
+      "type": 1,
+      "name": "Synthetic login",
+      "organizationId": "00000000-0000-4000-8000-000000000100",
+      "collectionIds": [],
+      "folderId": null,
+      "favorite": false,
+      "reprompt": 0,
+      "notes": null,
+      "fields": [],
+      "passwordHistory": [],
+      "attachments": [],
+      "creationDate": "2025-01-01T00:00:00.000Z",
+      "revisionDate": "2025-01-01T00:00:00.000Z",
+      "deletedDate": null,
+      "login": {
+        "username": "user@example.com",
+        "password": "FakePassword123!",
+        "totp": null,
+        "fido2Credentials": [],
+        "uris": [
+          {
+            "uri": "https://account.example.com/profile",
+            "match": 1
+          }
+        ]
+      }
+    },
+    {
+      "object": "item",
+      "id": "00000000-0000-4000-8000-000000000014",
+      "type": 1,
+      "name": "Synthetic login",
+      "organizationId": null,
+      "collectionIds": [
+        "00000000-0000-4000-8000-000000000101"
+      ],
+      "folderId": null,
+      "favorite": false,
+      "reprompt": 0,
+      "notes": null,
+      "fields": [],
+      "passwordHistory": [],
+      "attachments": [],
+      "creationDate": "2025-01-01T00:00:00.000Z",
+      "revisionDate": "2025-01-01T00:00:00.000Z",
+      "deletedDate": null,
+      "login": {
+        "username": "user@example.com",
+        "password": "FakePassword123!",
+        "totp": null,
+        "fido2Credentials": [],
+        "uris": [
+          {
+            "uri": "https://account.example.com/profile",
+            "match": 1
+          }
+        ]
+      }
+    },
+    {
+      "object": "item",
+      "id": "00000000-0000-4000-8000-000000000015",
+      "type": 1,
+      "name": "Different synthetic login",
+      "organizationId": null,
+      "collectionIds": [],
+      "folderId": null,
+      "favorite": false,
+      "reprompt": 0,
+      "notes": null,
+      "fields": [],
+      "passwordHistory": [],
+      "attachments": [],
+      "creationDate": "2025-01-01T00:00:00.000Z",
+      "revisionDate": "2025-01-01T00:00:00.000Z",
+      "deletedDate": null,
+      "login": {
+        "username": "user@example.com",
+        "password": "FakePassword123!",
+        "totp": null,
+        "fido2Credentials": [],
+        "uris": [
+          {
+            "uri": "https://account.example.com/profile",
+            "match": 1
+          }
+        ]
+      }
+    },
+    {
+      "object": "item",
+      "id": "00000000-0000-4000-8000-000000000016",
+      "type": 1,
+      "name": "Synthetic login",
+      "organizationId": null,
+      "collectionIds": [],
+      "folderId": null,
+      "favorite": false,
+      "reprompt": 0,
+      "notes": "Different synthetic note",
+      "fields": [],
+      "passwordHistory": [],
+      "attachments": [],
+      "creationDate": "2025-01-01T00:00:00.000Z",
+      "revisionDate": "2025-01-01T00:00:00.000Z",
+      "deletedDate": null,
+      "login": {
+        "username": "user@example.com",
+        "password": "FakePassword123!",
+        "totp": null,
+        "fido2Credentials": [],
+        "uris": [
+          {
+            "uri": "https://account.example.com/profile",
+            "match": 1
+          }
+        ]
+      }
+    },
+    {
+      "object": "item",
+      "id": "00000000-0000-4000-8000-000000000017",
+      "type": 1,
+      "name": "Synthetic login",
+      "organizationId": null,
+      "collectionIds": [],
+      "folderId": null,
+      "favorite": true,
+      "reprompt": 0,
+      "notes": null,
+      "fields": [],
+      "passwordHistory": [],
+      "attachments": [],
+      "creationDate": "2025-01-01T00:00:00.000Z",
+      "revisionDate": "2025-01-01T00:00:00.000Z",
+      "deletedDate": null,
+      "login": {
+        "username": "user@example.com",
+        "password": "FakePassword123!",
+        "totp": null,
+        "fido2Credentials": [],
+        "uris": [
+          {
+            "uri": "https://account.example.com/profile",
+            "match": 1
+          }
+        ]
+      }
+    },
+    {
+      "object": "item",
+      "id": "00000000-0000-4000-8000-000000000018",
+      "type": 1,
+      "name": "Synthetic login",
+      "organizationId": null,
+      "collectionIds": [],
+      "folderId": null,
+      "favorite": false,
+      "reprompt": 0,
+      "notes": null,
+      "fields": [],
+      "passwordHistory": [],
+      "attachments": [],
+      "creationDate": "2025-01-01T00:00:00.000Z",
+      "revisionDate": "2025-01-01T00:00:00.000Z",
+      "deletedDate": null,
+      "login": {
+        "username": "user@example.com",
+        "password": "FakePassword123!",
+        "totp": null,
+        "fido2Credentials": [],
+        "uris": [
+          {
+            "uri": "https://unlisted.example.org",
+            "match": null
+          }
+        ]
+      }
+    },
+    {
+      "object": "item",
+      "id": "00000000-0000-4000-8000-000000000019",
+      "type": 1,
+      "name": "Synthetic login",
+      "organizationId": null,
+      "collectionIds": [],
+      "folderId": null,
+      "favorite": false,
+      "reprompt": 0,
+      "notes": null,
+      "fields": [],
+      "passwordHistory": [],
+      "attachments": [],
+      "creationDate": "2025-01-01T00:00:00.000Z",
+      "revisionDate": "2025-01-01T00:00:00.000Z",
+      "deletedDate": null,
+      "login": {
+        "username": "user@example.com",
+        "password": "FakePassword123!",
+        "totp": null,
+        "fido2Credentials": [],
+        "uris": [
+          {
+            "uri": "https://login.example.net",
+            "match": null
+          },
+          {
+            "uri": "https://account.example.net",
+            "match": 4
+          }
+        ]
+      }
+    }
+  ]
+}
